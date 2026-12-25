@@ -15,8 +15,23 @@ h1 {
   font-weight: normal;
 }
 
+h2 {
+  margin: 36px 0 12px;
+  font-size: 28px;
+  font-weight: normal;
+}
+
 p {
   margin: 0;
+}
+
+ul {
+  margin: 12px 0 0;
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 6px;
 }
 
 a {
