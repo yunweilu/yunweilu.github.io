@@ -56,10 +56,7 @@ a:hover {
 .photo {
   flex: none;
   width: 200px;
-  height: 270px;
-  object-fit: cover;
-  object-position: center 70%;
-  filter: brightness(1.04);
+  height: 200px;
 }
 
 .links {
